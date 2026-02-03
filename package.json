@@ -1,0 +1,12 @@
+{
+  "name": "employee-attendance-system-mern",
+  "version": "1.0.0",
+  "description": "<div align=\"center\">\r   <br />\r     <a href=\"#\" target=\"_blank\">\r       <img src=\"./nonRelatedAssets/preview.png\" alt=\"Employee Attendance System\">\r     </a>\r   <br />",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
